@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0165EE432F73B00500B55B1B /* WishCalendarRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE192F73B00500B55B1B /* WishCalendarRouter.swift */; };
+		0165EE442F73B00500B55B1B /* WishCalendarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE1A2F73B00500B55B1B /* WishCalendarViewController.swift */; };
+		0165EE452F73B00500B55B1B /* WishMakerBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE1C2F73B00500B55B1B /* WishMakerBuilder.swift */; };
+		0165EE462F73B00500B55B1B /* WishMakerInteractorProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE1E2F73B00500B55B1B /* WishMakerInteractorProtocol.swift */; };
+		0165EE472F73B00500B55B1B /* WishMakerPresenterProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE1F2F73B00500B55B1B /* WishMakerPresenterProtocol.swift */; };
+		0165EE482F73B00500B55B1B /* WishMakerRouterProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE202F73B00500B55B1B /* WishMakerRouterProtocol.swift */; };
+		0165EE492F73B00500B55B1B /* WishMakerViewProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE212F73B00500B55B1B /* WishMakerViewProtocol.swift */; };
+		0165EE4A2F73B00500B55B1B /* ColorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE232F73B00500B55B1B /* ColorModel.swift */; };
+		0165EE4B2F73B00500B55B1B /* WishMakerInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE252F73B00500B55B1B /* WishMakerInteractor.swift */; };
+		0165EE4C2F73B00500B55B1B /* WishMakerPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE272F73B00500B55B1B /* WishMakerPresenter.swift */; };
+		0165EE4D2F73B00500B55B1B /* WishMakerRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE292F73B00500B55B1B /* WishMakerRouter.swift */; };
+		0165EE4E2F73B00500B55B1B /* WishMakerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE2B2F73B00500B55B1B /* WishMakerViewController.swift */; };
+		0165EE4F2F73B00500B55B1B /* WishStoringBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE2E2F73B00500B55B1B /* WishStoringBuilder.swift */; };
+		0165EE502F73B00500B55B1B /* WishStoringInteractorProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE302F73B00500B55B1B /* WishStoringInteractorProtocol.swift */; };
+		0165EE512F73B00500B55B1B /* WishStoringPresenterProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE312F73B00500B55B1B /* WishStoringPresenterProtocol.swift */; };
+		0165EE522F73B00500B55B1B /* WishStoringProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE322F73B00500B55B1B /* WishStoringProtocol.swift */; };
+		0165EE532F73B00500B55B1B /* WishStoringViewProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE332F73B00500B55B1B /* WishStoringViewProtocol.swift */; };
+		0165EE542F73B00500B55B1B /* Wish.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE352F73B00500B55B1B /* Wish.swift */; };
+		0165EE552F73B00500B55B1B /* WishStoringInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE372F73B00500B55B1B /* WishStoringInteractor.swift */; };
+		0165EE562F73B00500B55B1B /* WishStoringPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE392F73B00500B55B1B /* WishStoringPresenter.swift */; };
+		0165EE572F73B00500B55B1B /* WishStoringRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE3B2F73B00500B55B1B /* WishStoringRouter.swift */; };
+		0165EE582F73B00500B55B1B /* AddWishCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE3D2F73B00500B55B1B /* AddWishCell.swift */; };
+		0165EE592F73B00500B55B1B /* WishStoringViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE3E2F73B00500B55B1B /* WishStoringViewController.swift */; };
+		0165EE5A2F73B00500B55B1B /* WrittenWishCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE3F2F73B00500B55B1B /* WrittenWishCell.swift */; };
+		0165EE612F73B30200B55B1B /* WishCalendarDefaultCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE602F73B30200B55B1B /* WishCalendarDefaultCell.swift */; };
+		0165EE632F73B6E100B55B1B /* WishEventModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE622F73B6E100B55B1B /* WishEventModel.swift */; };
+		0165EE652F73B70F00B55B1B /* WishEventCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE642F73B70F00B55B1B /* WishEventCell.swift */; };
+		0165EE672F73C1AB00B55B1B /* WishEventCreationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE662F73C1AB00B55B1B /* WishEventCreationController.swift */; };
+		0165EE692F73C44F00B55B1B /* CalendarEventModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE682F73C44F00B55B1B /* CalendarEventModel.swift */; };
+		0165EE6C2F73C49600B55B1B /* CalendarManaging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE6B2F73C49600B55B1B /* CalendarManaging.swift */; };
+		0165EE6E2F73C4B100B55B1B /* CalendarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE6D2F73C4B100B55B1B /* CalendarManager.swift */; };
+		0165EE732F73C88300B55B1B /* CustomSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE6F2F73C88300B55B1B /* CustomSlider.swift */; };
+		0165EE742F73C88300B55B1B /* RandomColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE702F73C88300B55B1B /* RandomColors.swift */; };
+		0165EE752F73C88300B55B1B /* UIView+Pin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE712F73C88300B55B1B /* UIView+Pin.swift */; };
+		0165EE782F73C8A900B55B1B /* UserDefaultsCodableStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE772F73C8A900B55B1B /* UserDefaultsCodableStorage.swift */; };
+		0165EE7A2F73C8CD00B55B1B /* WishStorageProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE792F73C8CD00B55B1B /* WishStorageProtocol.swift */; };
+		0165EE7E2F73D58300B55B1B /* WishEventStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0165EE7D2F73D58300B55B1B /* WishEventStorage.swift */; };
+		01AC678A2EB0B6D500DEB688 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01AC67722EB0B6D500DEB688 /* AppDelegate.swift */; };
+		01AC67902EB0B6D500DEB688 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01AC677A2EB0B6D500DEB688 /* SceneDelegate.swift */; };
+		01AC67942EB0B6D500DEB688 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 01AC67732EB0B6D500DEB688 /* Assets.xcassets */; };
+		01AC67D82EB0C9EA00DEB688 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01AC67D72EB0C9EA00DEB688 /* Constants.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0165EE192F73B00500B55B1B /* WishCalendarRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishCalendarRouter.swift; sourceTree = "<group>"; };
+		0165EE1A2F73B00500B55B1B /* WishCalendarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishCalendarViewController.swift; sourceTree = "<group>"; };
+		0165EE1C2F73B00500B55B1B /* WishMakerBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerBuilder.swift; sourceTree = "<group>"; };
+		0165EE1E2F73B00500B55B1B /* WishMakerInteractorProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerInteractorProtocol.swift; sourceTree = "<group>"; };
+		0165EE1F2F73B00500B55B1B /* WishMakerPresenterProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerPresenterProtocol.swift; sourceTree = "<group>"; };
+		0165EE202F73B00500B55B1B /* WishMakerRouterProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerRouterProtocol.swift; sourceTree = "<group>"; };
+		0165EE212F73B00500B55B1B /* WishMakerViewProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerViewProtocol.swift; sourceTree = "<group>"; };
+		0165EE232F73B00500B55B1B /* ColorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorModel.swift; sourceTree = "<group>"; };
+		0165EE252F73B00500B55B1B /* WishMakerInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerInteractor.swift; sourceTree = "<group>"; };
+		0165EE272F73B00500B55B1B /* WishMakerPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerPresenter.swift; sourceTree = "<group>"; };
+		0165EE292F73B00500B55B1B /* WishMakerRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerRouter.swift; sourceTree = "<group>"; };
+		0165EE2B2F73B00500B55B1B /* WishMakerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishMakerViewController.swift; sourceTree = "<group>"; };
+		0165EE2E2F73B00500B55B1B /* WishStoringBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringBuilder.swift; sourceTree = "<group>"; };
+		0165EE302F73B00500B55B1B /* WishStoringInteractorProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringInteractorProtocol.swift; sourceTree = "<group>"; };
+		0165EE312F73B00500B55B1B /* WishStoringPresenterProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringPresenterProtocol.swift; sourceTree = "<group>"; };
+		0165EE322F73B00500B55B1B /* WishStoringProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringProtocol.swift; sourceTree = "<group>"; };
+		0165EE332F73B00500B55B1B /* WishStoringViewProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringViewProtocol.swift; sourceTree = "<group>"; };
+		0165EE352F73B00500B55B1B /* Wish.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wish.swift; sourceTree = "<group>"; };
+		0165EE372F73B00500B55B1B /* WishStoringInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringInteractor.swift; sourceTree = "<group>"; };
+		0165EE392F73B00500B55B1B /* WishStoringPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringPresenter.swift; sourceTree = "<group>"; };
+		0165EE3B2F73B00500B55B1B /* WishStoringRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringRouter.swift; sourceTree = "<group>"; };
+		0165EE3D2F73B00500B55B1B /* AddWishCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWishCell.swift; sourceTree = "<group>"; };
+		0165EE3E2F73B00500B55B1B /* WishStoringViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStoringViewController.swift; sourceTree = "<group>"; };
+		0165EE3F2F73B00500B55B1B /* WrittenWishCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrittenWishCell.swift; sourceTree = "<group>"; };
+		0165EE602F73B30200B55B1B /* WishCalendarDefaultCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishCalendarDefaultCell.swift; sourceTree = "<group>"; };
+		0165EE622F73B6E100B55B1B /* WishEventModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishEventModel.swift; sourceTree = "<group>"; };
+		0165EE642F73B70F00B55B1B /* WishEventCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishEventCell.swift; sourceTree = "<group>"; };
+		0165EE662F73C1AB00B55B1B /* WishEventCreationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishEventCreationController.swift; sourceTree = "<group>"; };
+		0165EE682F73C44F00B55B1B /* CalendarEventModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEventModel.swift; sourceTree = "<group>"; };
+		0165EE6B2F73C49600B55B1B /* CalendarManaging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarManaging.swift; sourceTree = "<group>"; };
+		0165EE6D2F73C4B100B55B1B /* CalendarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarManager.swift; sourceTree = "<group>"; };
+		0165EE6F2F73C88300B55B1B /* CustomSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSlider.swift; sourceTree = "<group>"; };
+		0165EE702F73C88300B55B1B /* RandomColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomColors.swift; sourceTree = "<group>"; };
+		0165EE712F73C88300B55B1B /* UIView+Pin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Pin.swift"; sourceTree = "<group>"; };
+		0165EE772F73C8A900B55B1B /* UserDefaultsCodableStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsCodableStorage.swift; sourceTree = "<group>"; };
+		0165EE792F73C8CD00B55B1B /* WishStorageProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishStorageProtocol.swift; sourceTree = "<group>"; };
+		0165EE7D2F73D58300B55B1B /* WishEventStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishEventStorage.swift; sourceTree = "<group>"; };
+		01AC67722EB0B6D500DEB688 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		01AC67732EB0B6D500DEB688 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		01AC67772EB0B6D500DEB688 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		01AC677A2EB0B6D500DEB688 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		01AC67D72EB0C9EA00DEB688 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		01B3F56C2E80664E003CF543 /* nmrusanovPW2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = nmrusanovPW2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		01B3F5692E80664E003CF543 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0165EE1B2F73B00500B55B1B /* WishCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE6A2F73C49000B55B1B /* Contracts */,
+				0165EE662F73C1AB00B55B1B /* WishEventCreationController.swift */,
+				0165EE5F2F73B03700B55B1B /* Router */,
+				0165EE5E2F73B02900B55B1B /* Entity */,
+				0165EE5D2F73B02100B55B1B /* Presenter */,
+				0165EE5C2F73B01900B55B1B /* Interactor */,
+				0165EE5B2F73B00900B55B1B /* View */,
+				0165EE1A2F73B00500B55B1B /* WishCalendarViewController.swift */,
+			);
+			path = WishCalendar;
+			sourceTree = "<group>";
+		};
+		0165EE1D2F73B00500B55B1B /* Builder */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE1C2F73B00500B55B1B /* WishMakerBuilder.swift */,
+			);
+			path = Builder;
+			sourceTree = "<group>";
+		};
+		0165EE222F73B00500B55B1B /* Contracts */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE1E2F73B00500B55B1B /* WishMakerInteractorProtocol.swift */,
+				0165EE1F2F73B00500B55B1B /* WishMakerPresenterProtocol.swift */,
+				0165EE202F73B00500B55B1B /* WishMakerRouterProtocol.swift */,
+				0165EE212F73B00500B55B1B /* WishMakerViewProtocol.swift */,
+			);
+			path = Contracts;
+			sourceTree = "<group>";
+		};
+		0165EE242F73B00500B55B1B /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE232F73B00500B55B1B /* ColorModel.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		0165EE262F73B00500B55B1B /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE252F73B00500B55B1B /* WishMakerInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		0165EE282F73B00500B55B1B /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE272F73B00500B55B1B /* WishMakerPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		0165EE2A2F73B00500B55B1B /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE292F73B00500B55B1B /* WishMakerRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0165EE2C2F73B00500B55B1B /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE2B2F73B00500B55B1B /* WishMakerViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0165EE2D2F73B00500B55B1B /* WishMaker */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE1D2F73B00500B55B1B /* Builder */,
+				0165EE222F73B00500B55B1B /* Contracts */,
+				0165EE242F73B00500B55B1B /* Entities */,
+				0165EE262F73B00500B55B1B /* Interactor */,
+				0165EE282F73B00500B55B1B /* Presenter */,
+				0165EE2A2F73B00500B55B1B /* Router */,
+				0165EE2C2F73B00500B55B1B /* View */,
+			);
+			path = WishMaker;
+			sourceTree = "<group>";
+		};
+		0165EE2F2F73B00500B55B1B /* Builder */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE2E2F73B00500B55B1B /* WishStoringBuilder.swift */,
+			);
+			path = Builder;
+			sourceTree = "<group>";
+		};
+		0165EE342F73B00500B55B1B /* Contracts */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE302F73B00500B55B1B /* WishStoringInteractorProtocol.swift */,
+				0165EE312F73B00500B55B1B /* WishStoringPresenterProtocol.swift */,
+				0165EE322F73B00500B55B1B /* WishStoringProtocol.swift */,
+				0165EE332F73B00500B55B1B /* WishStoringViewProtocol.swift */,
+				0165EE792F73C8CD00B55B1B /* WishStorageProtocol.swift */,
+			);
+			path = Contracts;
+			sourceTree = "<group>";
+		};
+		0165EE362F73B00500B55B1B /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE352F73B00500B55B1B /* Wish.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		0165EE382F73B00500B55B1B /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE372F73B00500B55B1B /* WishStoringInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		0165EE3A2F73B00500B55B1B /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE392F73B00500B55B1B /* WishStoringPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		0165EE3C2F73B00500B55B1B /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE3B2F73B00500B55B1B /* WishStoringRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0165EE402F73B00500B55B1B /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE3D2F73B00500B55B1B /* AddWishCell.swift */,
+				0165EE3E2F73B00500B55B1B /* WishStoringViewController.swift */,
+				0165EE3F2F73B00500B55B1B /* WrittenWishCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0165EE412F73B00500B55B1B /* WishStoringScreen */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE2F2F73B00500B55B1B /* Builder */,
+				0165EE342F73B00500B55B1B /* Contracts */,
+				0165EE362F73B00500B55B1B /* Entity */,
+				0165EE382F73B00500B55B1B /* Interactor */,
+				0165EE3A2F73B00500B55B1B /* Presenter */,
+				0165EE3C2F73B00500B55B1B /* Router */,
+				0165EE402F73B00500B55B1B /* View */,
+			);
+			path = WishStoringScreen;
+			sourceTree = "<group>";
+		};
+		0165EE422F73B00500B55B1B /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE2D2F73B00500B55B1B /* WishMaker */,
+				0165EE412F73B00500B55B1B /* WishStoringScreen */,
+				0165EE1B2F73B00500B55B1B /* WishCalendar */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		0165EE5B2F73B00900B55B1B /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE642F73B70F00B55B1B /* WishEventCell.swift */,
+				0165EE602F73B30200B55B1B /* WishCalendarDefaultCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0165EE5C2F73B01900B55B1B /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		0165EE5D2F73B02100B55B1B /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		0165EE5E2F73B02900B55B1B /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE682F73C44F00B55B1B /* CalendarEventModel.swift */,
+				0165EE622F73B6E100B55B1B /* WishEventModel.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		0165EE5F2F73B03700B55B1B /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE7D2F73D58300B55B1B /* WishEventStorage.swift */,
+				0165EE6D2F73C4B100B55B1B /* CalendarManager.swift */,
+				0165EE192F73B00500B55B1B /* WishCalendarRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0165EE6A2F73C49000B55B1B /* Contracts */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE6B2F73C49600B55B1B /* CalendarManaging.swift */,
+			);
+			path = Contracts;
+			sourceTree = "<group>";
+		};
+		0165EE722F73C88300B55B1B /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE6F2F73C88300B55B1B /* CustomSlider.swift */,
+				0165EE702F73C88300B55B1B /* RandomColors.swift */,
+				0165EE712F73C88300B55B1B /* UIView+Pin.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		0165EE762F73C88700B55B1B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				0165EE772F73C8A900B55B1B /* UserDefaultsCodableStorage.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		01AC677E2EB0B6D500DEB688 /* nmrusanovPW2 */ = {
+			isa = PBXGroup;
+			children = (
+				01AC67D72EB0C9EA00DEB688 /* Constants.swift */,
+				01AC67722EB0B6D500DEB688 /* AppDelegate.swift */,
+				01AC677A2EB0B6D500DEB688 /* SceneDelegate.swift */,
+				01AC67732EB0B6D500DEB688 /* Assets.xcassets */,
+				01AC67772EB0B6D500DEB688 /* Info.plist */,
+				0165EE762F73C88700B55B1B /* Core */,
+				0165EE422F73B00500B55B1B /* Modules */,
+				0165EE722F73C88300B55B1B /* Utilities */,
+			);
+			path = nmrusanovPW2;
+			sourceTree = "<group>";
+		};
+		01B3F5632E80664E003CF543 = {
+			isa = PBXGroup;
+			children = (
+				01AC677E2EB0B6D500DEB688 /* nmrusanovPW2 */,
+				01B3F56D2E80664E003CF543 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		01B3F56D2E80664E003CF543 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				01B3F56C2E80664E003CF543 /* nmrusanovPW2.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		01B3F56B2E80664E003CF543 /* nmrusanovPW2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01B3F57F2E806650003CF543 /* Build configuration list for PBXNativeTarget "nmrusanovPW2" */;
+			buildPhases = (
+				01B3F5682E80664E003CF543 /* Sources */,
+				01B3F5692E80664E003CF543 /* Frameworks */,
+				01B3F56A2E80664E003CF543 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = nmrusanovPW2;
+			packageProductDependencies = (
+			);
+			productName = nmrusanovPW2;
+			productReference = 01B3F56C2E80664E003CF543 /* nmrusanovPW2.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		01B3F5642E80664E003CF543 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					01B3F56B2E80664E003CF543 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 01B3F5672E80664E003CF543 /* Build configuration list for PBXProject "nmrusanovPW2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 01B3F5632E80664E003CF543;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 01B3F56D2E80664E003CF543 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				01B3F56B2E80664E003CF543 /* nmrusanovPW2 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		01B3F56A2E80664E003CF543 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01AC67942EB0B6D500DEB688 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		01B3F5682E80664E003CF543 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01AC67D82EB0C9EA00DEB688 /* Constants.swift in Sources */,
+				0165EE672F73C1AB00B55B1B /* WishEventCreationController.swift in Sources */,
+				0165EE782F73C8A900B55B1B /* UserDefaultsCodableStorage.swift in Sources */,
+				01AC678A2EB0B6D500DEB688 /* AppDelegate.swift in Sources */,
+				0165EE432F73B00500B55B1B /* WishCalendarRouter.swift in Sources */,
+				0165EE692F73C44F00B55B1B /* CalendarEventModel.swift in Sources */,
+				0165EE442F73B00500B55B1B /* WishCalendarViewController.swift in Sources */,
+				0165EE452F73B00500B55B1B /* WishMakerBuilder.swift in Sources */,
+				0165EE612F73B30200B55B1B /* WishCalendarDefaultCell.swift in Sources */,
+				0165EE462F73B00500B55B1B /* WishMakerInteractorProtocol.swift in Sources */,
+				0165EE472F73B00500B55B1B /* WishMakerPresenterProtocol.swift in Sources */,
+				0165EE482F73B00500B55B1B /* WishMakerRouterProtocol.swift in Sources */,
+				0165EE492F73B00500B55B1B /* WishMakerViewProtocol.swift in Sources */,
+				0165EE4A2F73B00500B55B1B /* ColorModel.swift in Sources */,
+				0165EE6C2F73C49600B55B1B /* CalendarManaging.swift in Sources */,
+				0165EE4B2F73B00500B55B1B /* WishMakerInteractor.swift in Sources */,
+				0165EE4C2F73B00500B55B1B /* WishMakerPresenter.swift in Sources */,
+				0165EE6E2F73C4B100B55B1B /* CalendarManager.swift in Sources */,
+				0165EE4D2F73B00500B55B1B /* WishMakerRouter.swift in Sources */,
+				0165EE652F73B70F00B55B1B /* WishEventCell.swift in Sources */,
+				0165EE4E2F73B00500B55B1B /* WishMakerViewController.swift in Sources */,
+				0165EE7E2F73D58300B55B1B /* WishEventStorage.swift in Sources */,
+				0165EE4F2F73B00500B55B1B /* WishStoringBuilder.swift in Sources */,
+				0165EE502F73B00500B55B1B /* WishStoringInteractorProtocol.swift in Sources */,
+				0165EE512F73B00500B55B1B /* WishStoringPresenterProtocol.swift in Sources */,
+				0165EE522F73B00500B55B1B /* WishStoringProtocol.swift in Sources */,
+				0165EE532F73B00500B55B1B /* WishStoringViewProtocol.swift in Sources */,
+				0165EE542F73B00500B55B1B /* Wish.swift in Sources */,
+				0165EE7A2F73C8CD00B55B1B /* WishStorageProtocol.swift in Sources */,
+				0165EE552F73B00500B55B1B /* WishStoringInteractor.swift in Sources */,
+				0165EE562F73B00500B55B1B /* WishStoringPresenter.swift in Sources */,
+				0165EE572F73B00500B55B1B /* WishStoringRouter.swift in Sources */,
+				0165EE582F73B00500B55B1B /* AddWishCell.swift in Sources */,
+				0165EE732F73C88300B55B1B /* CustomSlider.swift in Sources */,
+				0165EE742F73C88300B55B1B /* RandomColors.swift in Sources */,
+				0165EE752F73C88300B55B1B /* UIView+Pin.swift in Sources */,
+				0165EE592F73B00500B55B1B /* WishStoringViewController.swift in Sources */,
+				0165EE5A2F73B00500B55B1B /* WrittenWishCell.swift in Sources */,
+				0165EE632F73B6E100B55B1B /* WishEventModel.swift in Sources */,
+				01AC67902EB0B6D500DEB688 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		01B3F5802E806650003CF543 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = nmrusanovPW2/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Nikita.nmrusanovPW2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		01B3F5812E806650003CF543 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = nmrusanovPW2/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Nikita.nmrusanovPW2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		01B3F5822E806650003CF543 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		01B3F5832E806650003CF543 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01B3F5672E80664E003CF543 /* Build configuration list for PBXProject "nmrusanovPW2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01B3F5822E806650003CF543 /* Debug */,
+				01B3F5832E806650003CF543 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		01B3F57F2E806650003CF543 /* Build configuration list for PBXNativeTarget "nmrusanovPW2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01B3F5802E806650003CF543 /* Debug */,
+				01B3F5812E806650003CF543 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 01B3F5642E80664E003CF543 /* Project object */;
+}
